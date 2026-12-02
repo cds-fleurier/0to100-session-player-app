@@ -47,7 +47,7 @@ const els = {
   playerSession: document.getElementById("playerSession"),
   changeSessionBtn: document.getElementById("changeSessionBtn"),
 };
-const APP_VERSION = "v1.38.0";
+const APP_VERSION = "v1.38.1";
 
 // localStorage peut lever une exception (navigation privée, stockage plein ou bloqué) :
 // le player doit marcher quand même, sans mémoriser les réglages.
@@ -1810,7 +1810,7 @@ function announceStepStart(step) {
   saveProgress();
 }
 
-// Fin de séance (v1.38.0, idées de Charles) : une félicitation tirée au sort,
+// Fin de séance (v1.38.1, idées de Charles) : une félicitation tirée au sort,
 // jamais deux fois la même d'affilée (`sportSessionLastCongrats`). Toutes sont
 // pré-enregistrées : collect-phrases.cjs les ajoute à chaque séance.
 // Accords à l'oral : « assuré » se prononce pareil au féminin.
@@ -1836,7 +1836,7 @@ function endPhrase() {
   return END_PHRASES[i];
 }
 
-// Mi-séance (v1.38.0, demande de Charles) : sur une séance de course, la voix
+// Mi-séance (v1.38.1, demande de Charles) : sur une séance de course, la voix
 // dit « tu es à 50 % » pour ceux qui font un aller-retour et veulent savoir où
 // faire demi-tour. On ne compte que la sortie : tout ce qui suit le dernier
 // checkpoint (« Sors… ») — la préparation à la maison est exclue. Séance de

@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables du projet sont documentées ici.
 
+## [1.38.1] - 2026-12-02
+
+### Modifié
+- **WOD KB Force (03/12)** : pause entre l'échauffement et les squats bulgares pour se mettre en place (banc, kettlebell). Le player s'arrête sur « Échauffement terminé. Mets-toi en place pour les squats bulgares, et appuie sur Démarrer quand tu es prêt. » et reprend sur Démarrer. Phrase enregistrée avec les deux voix (619 phrases).
+
 ## [1.38.0] - 2026-11-27
 
 ### Ajouté

@@ -590,6 +590,7 @@ window.VOICE_MANIFEST = {
   "Tu dois être en intensité 3. Finis en intensité 3.": "13c26db19a5c",
   "Tu es à 50 % de ta séance. Aller-retour : c'est l'heure du demi-tour.": "05e8c6e47976",
   "Écarte et relâche les orteils. 20 secondes.": "58981ed295f8",
+  "Échauffement terminé. Mets-toi en place pour les squats bulgares, et appuie sur Démarrer quand tu es prêt.": "f882404d23c2",
   "Échauffement, 5 tours : air squats, good mornings, planche, superman.": "69d9144d894b",
   "Éducatifs pompes, 3 fois. Gainage à genoux, pieds décollés. Descends en 5 secondes, remonte tranquille, puis étire-toi, fesses vers les talons. 45 secondes.": "80b2ee25b3c4",
   "Équilibre avec montée de genou, 3 minutes.": "036d0e9d6260",
@@ -2227,6 +2228,7 @@ window.VOICE_MANIFEST = {
    "9413a9602ea5",
    "591eec67d6c2",
    "2f3b3f0e1e82",
+   "f882404d23c2",
    "69d9144d894b"
   ],
   "PAVEL": [

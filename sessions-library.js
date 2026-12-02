@@ -2121,7 +2121,7 @@ const SESSION_LIBRARY = [
     id: "WOD-KB-FORCE",
     date: "03/12/26",
     title: "WOD KB — Force (squat bulgare, deadlift roumain, gobelet)",
-    subtitle: "≈ 40 min · échauffement 5 tours, puis 3 × 3 séries de 6 en tempo 3-0-1-0, 2 à 3 min de récup",
+    subtitle: "≈ 40 min · échauffement 5 tours, pause pour te mettre en place, puis 3 × 3 séries de 6 en tempo 3-0-1-0, 2 à 3 min de récup",
     advice:
       "Tempo 3-0-1-0 : 3 s pour descendre, pas de pause, 1 s pour remonter. Échauffement 5 tours : 10 air squats, 20 good mornings, 30 s de planche, 30 s de superman. Puis 3 séries de 6 squats bulgares par jambe, 3 séries de 6 deadlifts roumains par jambe, 3 séries de 6 squats gobelet, avec 2 à 3 min de récup entre les séries. Les répétitions sont à ton rythme : le player passe à la suite sans décompte.",
     options: [
@@ -2146,6 +2146,18 @@ const SESSION_LIBRARY = [
           { name: "20 good mornings", spoken: "20 good mornings", seconds: 40, estimated: true },
           { name: "Planche", spoken: "Planche", seconds: 30 },
           { name: "Superman", spoken: "Superman", seconds: 30 },
+        ],
+      },
+      {
+        // Demande du 02/12 : laisser le temps de se mettre en place (banc, kettlebell) avant les
+        // squats bulgares → pause, reprise sur Démarrer.
+        name: "Mise en place",
+        steps: [
+          {
+            kind: "checkpoint",
+            name: "Mise en place squats bulgares",
+            instruction: "Échauffement terminé. Mets-toi en place pour les squats bulgares, et appuie sur Démarrer quand tu es prêt.",
+          },
         ],
       },
       wodForceBlock("Squat bulgare", [
