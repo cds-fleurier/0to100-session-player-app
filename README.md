@@ -278,3 +278,7 @@ fixes n'auraient plus besoin du réseau).
 ## Licence
 
 Projet privé pour usage personnel (challenge 0 to 100).
+
+## Appli iPhone (`../player-ios`)
+
+L'appli télécharge depuis ce site `sessions-library.js`, `videos.js`, `script.js`, `voice/manifest.js` et les voix manquantes, à chaque ouverture : **une séance poussée ici arrive dans l'appli sans la reconstruire**. `ios.json` (`minAppBuild`) donne la version minimale de l'appli compatible : à monter (avec `WebContent.appBuild` côté appli) seulement si un changement du site exige un changement de `bridge.js` / `overrides.js` / Swift. Détail : `player-ios/README.md`.
