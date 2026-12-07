@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables du projet sont documentées ici.
 
+## [1.38.2] - 2026-12-07
+
+### Ajouté
+- **Séances datées** relevées dans le Nolio de Charles (la semaine du 07/12 et la suivante) : PAVEL 12' le 07/12 (21 min avec échauffement), CORE 30 s / 30 s en 4 tours le 10/12 et en 3 tours le 16/12. Remontée de Charles : « j'ai un PAVEL à faire mais il n'apparaît pas dans ma liste ».
+
 ## [1.38.1] - 2026-12-02
 
 ### Modifié

@@ -2297,6 +2297,9 @@ const LIBRARY_REPEATS = [
   { of: "PAVEL", date: "25/11/26", options: { cycles: 2 }, label: "21 min avec échauffement" },
   { of: "PAVEL", date: "28/11/26", options: { cycles: 3 }, label: "27 min avec échauffement" },
   { of: "CORE", date: "06/12/26", options: { tours: 3, core3030: 0 }, label: "9 min, 20 s / 40 s" },
+  { of: "PAVEL", date: "07/12/26", options: { cycles: 2 }, label: "21 min avec échauffement" },
+  { of: "CORE", date: "10/12/26", options: { tours: 4, core3030: 1 }, label: "12 min, 30 s / 30 s" },
+  { of: "CORE", date: "16/12/26", options: { tours: 3, core3030: 1 }, label: "9 min, 30 s / 30 s" },
 ];
 
 LIBRARY_REPEATS.forEach(({ of, date, options, label }) => {
