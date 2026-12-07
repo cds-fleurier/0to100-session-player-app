@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables du projet sont documentées ici.
 
+## [1.38.3] - 2026-12-07
+
+### Ajouté
+- **C2S11 (PMA en côte) datée du 09/12**, d'après le Nolio de Charles. Le corps de séance de Nolio est identique à celui du player ; on garde la préparation de 12 min du découpage de Céline (Nolio en annonce 16).
+
 ## [1.38.2] - 2026-12-07
 
 ### Ajouté

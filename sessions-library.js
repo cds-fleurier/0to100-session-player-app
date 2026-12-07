@@ -1950,6 +1950,7 @@ const SESSION_LIBRARY = [
   {
     // Doc de Céline (28/10) + 30 s de battement avant le corps de séance (Céline, 29/10).
     id: "C2S11",
+    date: "09/12/26",
     title: "C2S11 — PMA en côte",
     subtitle: "≈ 61 min · préparation 12 min, 10 min I1, gammes en côte, 2 blocs de 6 montées de 35 s en I4-I5, 5 min de retour au calme",
     advice:
