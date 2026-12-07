@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables du projet sont documentées ici.
 
+## [1.38.4] - 2026-12-07
+
+### Ajouté
+- **Protocole veille de course (18/12)**, d'après le Nolio de Charles (veille du Trail du 19/12) : course facile de 20, 25 ou 30 min (option, 20 par défaut), puis 6 accélérations de 15 s assez vite mais relâché (pas de sprint), chacune suivie de 45 s de retour en marchant au point de départ. Environ 26 min. 12 nouvelles phrases enregistrées avec les deux voix (631 phrases).
+
 ## [1.38.3] - 2026-12-07
 
 ### Ajouté

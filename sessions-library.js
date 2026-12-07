@@ -2286,6 +2286,52 @@ const SESSION_LIBRARY = [
       },
     ],
   },
+  {
+    // Nolio de Charles, 18/12 (veille du Trail du 19/12) : « 20 à 30' facile, puis 6 × 15''
+    // assez vite relâché (pas sprint), récup marchée jusqu'au point de départ des 15'' ».
+    // Récup marchée : 45 s estimées (retour à pied de ~15 s de course rapide).
+    id: "VEILLE-COURSE",
+    date: "18/12/26",
+    title: "Protocole veille de course",
+    subtitle: "≈ 26 min · 20 à 30 min de course facile, puis 6 accélérations de 15 s relâchées, retour en marchant",
+    advice:
+      "La veille de la course, on réveille les jambes sans se fatiguer. 20 à 30 min de course facile (tu peux parler sans effort), puis 6 fois 15 s assez vite mais relâché : surtout pas de sprint. Après chaque accélération, reviens en marchant jusqu'à ton point de départ.",
+    options: [
+      {
+        key: "easyRun",
+        label: "Course facile",
+        default: 1200,
+        choices: [
+          { value: 1200, label: "20 min" },
+          { value: 1500, label: "25 min" },
+          { value: 1800, label: "30 min" },
+        ],
+      },
+    ],
+    blocks: [
+      {
+        name: "Course facile",
+        steps: [
+          {
+            kind: "step",
+            name: "Course facile (I1)",
+            spoken: "Course facile. Tu dois pouvoir parler sans effort",
+            secondsFrom: "easyRun",
+            announceNext: true,
+          },
+        ],
+      },
+      {
+        name: "Accélérations",
+        rounds: 6,
+        intro: "6 accélérations de 15 secondes, assez vite mais relâché. Pas de sprint.",
+        round: [
+          { name: "15 s assez vite, relâché (pas de sprint)", spoken: "Accélère, assez vite mais relâché", seconds: 15, sayDuration: false },
+          { name: "Retour en marchant au point de départ", spoken: "Reviens en marchant jusqu'au point de départ", seconds: 45, announceNext: true, sayDuration: false },
+        ],
+      },
+    ],
+  },
 ];
 
 // Séances qui reviennent dans Nolio (PAVEL, CORE…) : une entrée de plus dans le
