@@ -297,16 +297,25 @@ const EDT_GAMMES_C2S5 = [
 ];
 
 // C2S11 : gammes en côte, 3 min (20 s de gamme en montée, 40 s de trot en redescendant).
+// C2S11 : Céline, 08/12 (pour coller à Nolio « 10' de gammes en côte ») : 10 fois 15 s en côte,
+// 45 s de récup en redescendant, « plus light ». Avant : 3 × 20 s / 40 s.
 const EDT_GAMMES_COTE = {
   name: "Gammes en côte",
-  intro: "Gammes en côte, 3 minutes. 20 secondes de gamme en montée, 40 secondes de trot en redescendant.",
+  intro: "Gammes en côte, 10 minutes. 15 secondes de gamme en montée, 45 secondes de récup en redescendant.",
   steps: [
-    ["Talons-fesses en côte", "Talons-fesses, en montée"],
-    ["Montées de genoux en côte", "Montées de genoux, en montée"],
-    ["Schtroumpf en côte", "Schtroumpf, en montée"],
+    ["Montées de genoux, jambe gauche", "Montées de genoux, jambe gauche"],
+    ["Montées de genoux, jambe droite", "Montées de genoux, jambe droite"],
+    ["Montées de genoux", "Montées de genoux"],
+    ["Talons-fesses, jambe gauche", "Talons-fesses, jambe gauche"],
+    ["Talons-fesses, jambe droite", "Talons-fesses, jambe droite"],
+    ["Talons-fesses", "Talons-fesses"],
+    ["Montées de genoux, arrêt bref tous les 5 appuis", "Montées de genoux, arrêt bref tous les 5 appuis"],
+    ["Talons-fesses, arrêt bref tous les 5 appuis", "Talons-fesses, arrêt bref tous les 5 appuis"],
+    ["Schtroumpf", "Schtroumpf"],
+    ["Schtroumpf", "Schtroumpf"],
   ].flatMap(([name, spoken]) => [
-    { kind: "step", name, spoken, seconds: 20, sayDuration: false },
-    { kind: "step", name: "Trot en descente", spoken: "Redescends en trottant", seconds: 40, sayDuration: false },
+    { kind: "step", name: `${name} en côte`, spoken: `${spoken}, en montée`, seconds: 15, sayDuration: false },
+    { kind: "step", name: "Récup en descente", spoken: "Redescends tranquille", seconds: 45, sayDuration: false },
   ]),
 };
 
@@ -352,7 +361,18 @@ function edtC2Warmup(gammes = EDT_GAMMES_C2S1, { balance: balanceKind = "mg" } =
       name: "Préparation (à la maison)",
       steps: [
         ...edtC2Mobility(),
-        {
+        balanceKind === "long" ? {
+          // C2S11, Céline 08/12 : 7 fois (20 s pied gauche, 10 s de stepper, 20 s pied droit, 10 s de stepper).
+          kind: "sequence",
+          name: "Équilibre",
+          intro: "Équilibre avec montée de genou, 7 minutes. 20 secondes par pied, 10 secondes de stepper entre les deux.",
+          items: Array.from({ length: 7 }, () => [
+            { ...balance("G"), sayDuration: false },
+            { name: "Stepper sur place", spoken: "Stepper", seconds: 10, sayDuration: false },
+            { ...balance("D"), sayDuration: false },
+            { name: "Stepper sur place", spoken: "Stepper", seconds: 10, sayDuration: false },
+          ]).flat(),
+        } : {
           kind: "sequence",
           name: "Équilibre",
           intro: skieur ? "Équilibre skieur, 3 minutes." : "Équilibre avec montée de genou, 3 minutes.",
@@ -1952,11 +1972,11 @@ const SESSION_LIBRARY = [
     id: "C2S11",
     date: "09/12/26",
     title: "C2S11 — PMA en côte",
-    subtitle: "≈ 61 min · préparation 12 min, 10 min I1, gammes en côte, 2 blocs de 6 montées de 35 s en I4-I5, 5 min de retour au calme",
+    subtitle: "≈ 72 min · préparation 16 min, 10 min I1, gammes en côte 10 min, 2 blocs de 6 montées de 35 s en I4-I5, 5 min de retour au calme",
     advice:
       "Côte moyenne. Une première montée de 35 s en I4-I5 : pose ton cône là où tu arrives, tu iras jusqu'à cette marque à chaque fois. Bloc 1, 6 fois : 45 s de fentes avant alternées, montée en I4-I5 jusqu'au cône, 1 min de descente en t'engageant mais en restant relâché. 2 min de récup. Bloc 2, 6 fois : pareil avec 35 s de climbers à la place des fentes. Retour au calme 5 min en I1.",
     blocks: [
-      ...edtC2Warmup(EDT_GAMMES_COTE),
+      ...edtC2Warmup(EDT_GAMMES_COTE, { balance: "long" }),
       {
         name: "Repérage du cône",
         steps: [
@@ -2599,6 +2619,7 @@ function compileLibrarySession(def, optionOverrides = {}) {
             spoken: it.spoken || it.name,
             seconds: it.seconds,
             cadence: Boolean(it.cadence),
+            sayDuration: it.sayDuration,
             intro: k === 0 ? introFor(item.intro) : undefined,
             blockName: block.name,
           });

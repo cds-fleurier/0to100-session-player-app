@@ -2,6 +2,15 @@
 
 Toutes les évolutions notables du projet sont documentées ici.
 
+## [1.38.5] - 2026-12-08
+
+### Modifié
+- **C2S11 (09/12) recalée sur Nolio**, avec les consignes de Céline du 08/12. La séance passe de 61 à 72 min (Nolio : 1 h 10).
+  - Équilibre : 7 min au lieu de 3, soit 7 fois (20 s pied gauche genou levé, 10 s de stepper, 20 s pied droit, 10 s de stepper).
+  - Gammes en côte : 10 min au lieu de 3, soit 10 fois (15 s en montée, 45 s de récup en redescendant), dans l'ordre : montées de genoux jambe gauche, jambe droite, les deux, talons-fesses jambe gauche, jambe droite, les deux, montées de genoux puis talons-fesses avec un arrêt bref tous les 5 appuis, schtroumpf, schtroumpf.
+- Moteur : `sayDuration: false` est maintenant respecté sur les items d'une `sequence` (utilisé seulement par cet équilibre ; les autres séances ne changent pas).
+- 13 nouvelles phrases enregistrées avec les deux voix (641 phrases).
+
 ## [1.38.4] - 2026-12-07
 
 ### Ajouté

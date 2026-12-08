@@ -47,7 +47,7 @@ const els = {
   playerSession: document.getElementById("playerSession"),
   changeSessionBtn: document.getElementById("changeSessionBtn"),
 };
-const APP_VERSION = "v1.38.4";
+const APP_VERSION = "v1.38.5";
 
 // localStorage peut lever une exception (navigation privée, stockage plein ou bloqué) :
 // le player doit marcher quand même, sans mémoriser les réglages.
