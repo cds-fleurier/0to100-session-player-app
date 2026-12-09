@@ -109,6 +109,8 @@ Séances disponibles :
 | `C2S14` | — | Simulation trail — mobilité 9 min, 7 × (9 min de rando-course I1-I2 + 35 s climbers + 25 s squats tempo 1-0-1-0), retour au calme 5 min I1. | 84 min |
 | `C1S2` | 19/09/26 | Course + renfo isométrique — 9 tours de 4 min course + 30 s + 30 s renfo (demi-squat statique / planche ventrale), I1 sur les tours impairs, I2 sur les pairs. Pas d'échauffement. | 45 min |
 
+Séances qui reviennent dans Nolio (`LIBRARY_REPEATS`, fin de `sessions-library.js`) : une entrée par date dans le sélecteur, même contenu, durée du jour par défaut. PAVEL : 11/11, 25/11, 07/12 (12', soit 21 min avec échauffement) ; 15/11, 20/11, 28/11 (18', soit 27 min). CORE : 22/11 et 10/12 (4 tours en 30 s / 30 s), 06/12 (3 tours en 20 s / 40 s), 16/12 (3 tours en 30 s / 30 s). Une nouvelle date dans Nolio = une ligne de plus.
+
 Notions propres à ces séances :
 
 - **Checkpoint** : step qui met le player en pause (ex. « Sors, et appuie sur Démarrer dès que tu es dehors »). La reprise se fait sur Démarrer.
